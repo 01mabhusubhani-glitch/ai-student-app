@@ -1,15 +1,32 @@
+import Link from "next/link";
+
 export default function Home() {
   return (
-    <main className="min-h-screen flex flex-col items-center justify-center bg-black text-white">
-      <h1 className="text-6xl font-bold">StudyIt</h1>
+    <main className="min-h-screen bg-black text-white flex flex-col items-center justify-center px-6">
+      <h1 className="text-6xl md:text-7xl font-extrabold tracking-tight">
+        StudyIt
+      </h1>
 
-      <p className="mt-4 text-xl text-gray-300">
-        Learn. Create. Solve.
+      <p className="mt-6 max-w-xl text-center text-lg text-gray-400">
+        Your all-in-one AI-powered study platform.
+        Chat with AI, generate images, solve problems, and learn faster.
       </p>
 
-      <button className="mt-8 px-8 py-3 rounded-xl bg-blue-600 hover:bg-blue-700 transition">
-        Get Started
-      </button>
+      <div className="mt-10 flex gap-4">
+        <Link
+          href="/chat"
+          className="rounded-xl bg-blue-600 px-8 py-3 font-semibold transition hover:bg-blue-700"
+        >
+          Get Started
+        </Link>
+
+        <Link
+          href="/image"
+          className="rounded-xl border border-gray-700 px-8 py-3 font-semibold transition hover:bg-white hover:text-black"
+        >
+          AI Images
+        </Link>
+      </div>
     </main>
   );
 }
